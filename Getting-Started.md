@@ -1,14 +1,12 @@
-# Getting Started
-
 To get started with DotNetToolkit.Repository, please follow these steps.
 
-**Installation**
+# Installation
 
 ```
 PM> Install-Package DotNetToolkit.Repository.InMemory
 ```
 
-**How to use**
+# How to use
 
 First we need to define an entity type which will be managed by the repository.
 
