@@ -2,7 +2,7 @@ The DotNetToolkit.Repository provides dependency injection packages which will r
 
 Currently, the following containers are supported by the DotNetToolkit.Repository:
 
-**Microsoft DependencyInjection**
+# Microsoft DependencyInjection
 
 The [DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection) provides an extension method for the ServiceCollection called AddRepositories, which will register all repositories.
 
