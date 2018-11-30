@@ -22,7 +22,7 @@ namespace MyApplicationDemo
 ```
 
 Create a RepositoryOptions object with a registered ORM provider to be used (in this example we will be using the in-memory database)
-For more configuration details, please check out the [Repository Options Configuration](/wiki/options-config) guide.
+For more configuration details, please check out the [Repository Options Configuration](wiki/Repository-Options-Configuration) guide.
 
 ```csharp
 using DotNetToolkit.Repository;
