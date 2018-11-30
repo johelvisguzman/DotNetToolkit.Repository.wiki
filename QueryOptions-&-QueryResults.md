@@ -6,7 +6,7 @@ Each of these strategies can be used as part of the QueryOptions.
 
 Whenever the repository uses a QueryOptions, in most cases, a QueryResults is returned. The QueryResults object holds the result that was returned as well as the total number of rows from the database (this information is obtained in a single select query statement, and can be helpful when doing pagination and need to know the original total count before pagination is applied).
 
-**Fetching Strategy**
+# Fetching Strategy
 
 ```csharp
 // **** Define a default fetching strategy ****
@@ -32,7 +32,7 @@ queryOptions = new QueryOptions<Customer>()
 var queryResult = repo.FindAll(queryOptions);
 ```
 
-**Specification Strategy**
+# Specification Strategy
 
 ```csharp
 // **** Define a default specification strategy to with a predicate which is used to filter the data ****
@@ -62,7 +62,7 @@ queryOptions = new QueryOptions<Customer>()
 var queryResult = repo.FindAll(queryOptions);
 ```
 
-**Pagination**
+# Pagination
 
 ```csharp
 // **** You can page the data using the query options ****
@@ -79,7 +79,7 @@ var queryOptions = new QueryOptions<Customer>()
 var queryResult = repo.FindAll(queryOptions);
 ```
 
-**Sorting**
+# Sorting
 
 ```csharp
 // **** You can sort the data using the query options ****
