@@ -79,4 +79,4 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-For more configuration details, please check out the [Config File Setup](wiki/config-file-setup) guide.
+For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
