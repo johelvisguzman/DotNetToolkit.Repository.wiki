@@ -1,5 +1,7 @@
 If you wish to use the configuration files to configure the repositories, please follow these steps:
 
+# Element Definitions
+
 Element | Description | Attributes
 --------- | ------------ | ------------
 defaultContextFactory | Defines the default repository context factory to use | Type string
@@ -7,6 +9,8 @@ interceptors | Accepts a collection of interceptor elements |
 interceptor | Defines an interceptor with a type and optional parameters | Type string
 parameters | Acceps a collection of parameter elements |
 parameter | Defines a parameter with a type and a value | Type string and a Value string
+
+# NET451 & NETSTANDARD_2
 
 **App.config**
 In order for the repositories to read data from the App.config the user will need to add a custom section handler and a configuration section:
@@ -32,6 +36,8 @@ In order for the repositories to read data from the App.config the user will nee
   </repository>
 </configuration>
 ```
+
+# NETSTANDARD_2
 
 **appsettings.config**
 In order for the repositories to read data from the appsettings.json file the user will need to add a section to the file:
