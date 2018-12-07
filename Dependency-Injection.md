@@ -7,13 +7,9 @@ Currently, the following containers are supported by the DotNetToolkit.Repositor
 The [DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection) provides an extension method for the ServiceCollection called AddRepositories, which will register all repositories.
 
 ```csharp
-public void ConfigureServices(IServiceCollection services)
-{
-  services.AddMvc();
-	
-  services.AddRepositories(options => 
-  {
-    options.UseInMemoryDatabase();
-  });
-}
+// microsoft's dependency injection service collection
+var services new ServiceCollection();
+
+// new extension methods for the services, which will register all the repositories
+services.AddRepositories(options => options.UseInMemoryDatabase());
 ```
