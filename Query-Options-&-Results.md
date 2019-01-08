@@ -35,7 +35,7 @@ var queryResult = repo.FindAll(queryOptions);
 # Specification Strategy
 
 ```csharp
-// **** Define a default specification strategy to with a predicate which is used to filter the data ****
+// **** Define a default specification strategy with a predicate which is used to filter the data ****
 
 var spec = new SpecificationQueryStrategy<Customer>(x => x.Name = "Random Name");
 
@@ -85,8 +85,8 @@ var queryResult = repo.FindAll(queryOptions);
 // **** You can sort the data using the query options ****
 
 var queryOptions = new QueryOptions<Customer>()
-  .SortBy(x => x.Id) // Ascending sort
-  .SortByDescending(x => x.Name); // Descending sort - Multiple sorting properties can be applied this way
+  .OrderBy(x => x.Id) // Ascending sort
+  .OrderByDescending(x => x.Name); // Descending sort - Multiple sorting properties can be applied this way
 
 // **** Gets the query result ****
 
