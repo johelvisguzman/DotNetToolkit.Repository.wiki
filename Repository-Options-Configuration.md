@@ -70,7 +70,15 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We can also use configuration files (which can be defined with interceptors)
+We can register a mapping provider which takes in a data reader object that is returned by an executed SQL query, and maps it into a new entity form. For more, please check out the [Execute Raw Sql Queries](/johelvisguzman/DotNetToolkit.Repository/wiki/Execute-Raw-Sql-Queries) guide.
+
+```csharp
+var options = new RepositoryOptionsBuilder()
+    .UseMapperProvider(new MapperProvider())
+    .Options;
+```
+
+We can also use configuration files (which can be defined with interceptors). For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
@@ -78,5 +86,3 @@ var options = new RepositoryOptionsBuilder()
     .UseConfiguration(Microsoft.Extensions.Configuration.IConfiguration) // for .netstandard2_0
     .Options;
 ```
-
-For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
