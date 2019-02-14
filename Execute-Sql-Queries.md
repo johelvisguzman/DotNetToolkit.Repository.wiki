@@ -3,7 +3,12 @@ The DotNetToolkit.Repository supports the ability to execute raw SQL queries.
 # Execute Sql Query
 
 ```csharp
-var repo = new Repository<Customer>();
+// Initialize the repo
+var options = new RepositoryOptionsBuilder()
+    .UseEntityFramework<TestAppDbContext>()
+    .Options;
+
+var repo = new Repository<Customer>(options);
 
 // The ExecuteSqlQuery is able to take in a function parameter for mapping a data reader into the new entity object
 var entitiesInDb = repo.ExecuteSqlQuery(@"
@@ -21,11 +26,18 @@ var entitiesInDb = repo.ExecuteSqlQuery(@"
 # Execute Sql Command
 
 ```csharp
-var repo = new Repository<Customer>();
+// Initialize the repo
+var options = new RepositoryOptionsBuilder()
+    .UseEntityFramework<TestAppDbContext>()
+    .Options;
+
+var repo = new Repository<Customer>(options);
 
 // The ExecuteSqlCommand is able to return the number of rows that were updated by the executed sql query
-var numOfRowsUpdated = repo.ExecuteSqlQuery(@"
+repo.ExecuteSqlQuery(@"
     DELETE FROM [dbo].[Customers] AS [C]
     WHERE [C].[Id] = 1"
-);
+
+// We can even call a stored procedure!
+repo.ExecuteSqlQuery(@"dbo.DeleteCustomerById(1)");
 ```
