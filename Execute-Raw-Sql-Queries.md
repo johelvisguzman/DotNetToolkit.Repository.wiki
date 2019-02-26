@@ -37,6 +37,7 @@ var repo = new Repository<Customer>(options);
 repo.ExecuteSqlQuery(@"
     DELETE FROM [dbo].[Customers] AS [C]
     WHERE [C].[Id] = 1"
+);
 
 // We can even call a stored procedure!
 repo.ExecuteSqlQuery(@"dbo.DeleteCustomerById(1)");
