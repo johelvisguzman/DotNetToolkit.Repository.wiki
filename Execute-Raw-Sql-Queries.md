@@ -34,11 +34,11 @@ var options = new RepositoryOptionsBuilder()
 var repo = new Repository<Customer>(options);
 
 // The ExecuteSqlCommand is able to return the number of rows that were updated by the executed sql query
-repo.ExecuteSqlQuery(@"
+repo.ExecuteSqlCommand(@"
     DELETE FROM [dbo].[Customers] AS [C]
     WHERE [C].[Id] = 1"
 );
 
 // We can even call a stored procedure!
-repo.ExecuteSqlQuery(@"dbo.DeleteCustomerById(1)");
+repo.ExecuteSqlCommand(@"dbo.DeleteCustomerById(1)");
 ```
