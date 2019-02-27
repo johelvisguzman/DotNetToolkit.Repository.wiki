@@ -70,6 +70,14 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
+We cab register a caching provider which allows for caching all query results within the repositories.
+
+```csharp
+var options = new RepositoryOptionsBuilder()
+    .UseCachingProvider(new InMemoryCacheProvider())
+    .Options;
+```
+
 We can register a mapping provider which takes in a data reader object that is returned by an executed SQL query, and maps it into a new entity form. For more, please check out the [Execute Raw Sql Queries](/johelvisguzman/DotNetToolkit.Repository/wiki/Execute-Raw-Sql-Queries) guide.
 
 ```csharp
