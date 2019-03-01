@@ -34,9 +34,13 @@ namespace MyApplicationDemo
     {
         static void Main(string[] args)
         {
+            // **** Configure Repository ****
+	    
             var options = new RepositoryOptionsBuilder()
                 .UseInMemoryDatabase()
                 .Options;
+
+            // **** Create the repository for a Customer entity ****
 
             var repo = new Repository<Customer>(options);
         }
@@ -63,6 +67,8 @@ namespace MyApplicationDemo
                 .UseInMemoryDatabase()
                 .Options;
 
+            // **** Create the repository for a Customer entity ****
+
             var repo = new Repository<Customer>(options);
 			
             // **** Create Items **** 
@@ -70,6 +76,10 @@ namespace MyApplicationDemo
             var customer = new Customer() { Id = 1, Name = "Random Name" }
 			
             repo.Add(customer);
+
+            // **** Find Items **** 
+            
+            customer = repo.Find(c=> c.Name.Equals("Random Name"));
 			
             // **** Update Items **** 
 
@@ -80,10 +90,6 @@ namespace MyApplicationDemo
             // **** Delete Items **** 
             
             repo.Delete(customer);
-			
-            // **** Find Items **** 
-            
-            repo.Find(c=> c.Name.Equals("Random Name"));
         }
     }
 }
