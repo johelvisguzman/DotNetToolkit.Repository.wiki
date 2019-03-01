@@ -13,16 +13,15 @@ First we need to define an entity type which will be managed by the repository.
 ```csharp
 namespace MyApplicationDemo
 {
-	public class Customer
-	{
-		public int Id { get; set; }
-		public string Name { get; set; }
-	}
+    public class Customer
+    {
+	public int Id { get; set; }
+        public string Name { get; set; }
+    }
 }
 ```
 
-Create a RepositoryOptions object with a registered ORM provider to be used (in this example we will be using the in-memory database)
-For more configuration details, please check out the [Repository Options Configuration](/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
+Create a RepositoryOptions object with a registered ORM provider to be used (in this example we will be using the in-memory database). The RepositoryOptions object is built using the RepositoryOptionsBuilder. For more configuration details, please check out the [Repository Options Configuration](/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
 
 ```csharp
 using DotNetToolkit.Repository;
@@ -84,7 +83,7 @@ namespace MyApplicationDemo
 			
             // **** Find Items **** 
             
-            repo.Find(predicate => predicate.Name.Equals("Random Name"));
+            repo.Find(c=> c.Name.Equals("Random Name"));
         }
     }
 }
