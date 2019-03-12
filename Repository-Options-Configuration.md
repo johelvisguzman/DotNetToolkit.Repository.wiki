@@ -9,6 +9,8 @@ var options = new RepositoryOptionsBuilder()
     .UseEntityFrameworkCore<AppDbContext>(...) // for entity framework core
     .UseAdoNet(...) // for pure ado.net (for testing purposes only)
     .UseInMemoryDatabase(...) // for an in-memory database (for testing purposes only)
+    .UseJsonDatabase(...) // for a JSON formatted database
+    .UseXmlDatabase(...) // for a XML formatted database
     .Options;
 ```
 
