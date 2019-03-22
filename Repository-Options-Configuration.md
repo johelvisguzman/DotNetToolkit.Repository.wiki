@@ -3,16 +3,12 @@ The RepositoryOptions object is built using the RepositoryOptionsBuilder.
 
 Currently the following are supported:
 
-```csharp
-var options = new RepositoryOptionsBuilder()
-    .UseEntityFramework<AppDbContext>(...) // for entity framework 6
-    .UseEntityFrameworkCore<AppDbContext>(...) // for entity framework core
-    .UseAdoNet(...) // for pure ado.net (for testing purposes only)
-    .UseInMemoryDatabase(...) // for an in-memory database (for testing purposes only)
-    .UseJsonDatabase(...) // for a JSON formatted database
-    .UseXmlDatabase(...) // for a XML formatted database
-    .Options;
-```
+* [DotNetToolkit.Repository.EntityFramework](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFramework)
+* [DotNetToolkit.Repository.EntityFrameworkCore](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
+* [DotNetToolkit.Repository.AdoNet](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AdoNet)
+* [DotNetToolkit.Repository.InMemory](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)
+* [DotNetToolkit.Repository.Json](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Json)
+* [DotNetToolkit.Repository.Xml](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Xml)
 
 Activity within a repository can be intercepted by registering an interceptor (This would be helpful if we need to update an object timestamp before adding it to the database or something)
 
