@@ -8,7 +8,7 @@ defaultContextFactory | Defines the default repository context factory to use | 
 interceptors | Accepts a collection of interceptor elements |
 parameters | Acceps a collection of parameter elements |
 
-# NET451 & NETSTANDARD_2
+# NET451 & NETSTANDARD2
 
 **App.config**
 In order for the repositories to read data from the App.config the user will need to add a custom section handler and a configuration section:
@@ -35,7 +35,7 @@ In order for the repositories to read data from the App.config the user will nee
 </configuration>
 ```
 
-# NETSTANDARD_2
+# NET451, NETSTANDARD1.3 & NETSTANDARD2
 
 **appsettings.config**
 In order for the repositories to read data from the appsettings.json file the user will need to add a section to the file:
