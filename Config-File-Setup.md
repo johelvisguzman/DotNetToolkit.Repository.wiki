@@ -6,9 +6,7 @@ Element | Description | Attributes
 --------- | ------------ | ------------
 defaultContextFactory | Defines the default repository context factory to use | Type string
 interceptors | Accepts a collection of interceptor elements |
-interceptor | Defines an interceptor with a type and optional parameters | Type string
 parameters | Acceps a collection of parameter elements |
-parameter | Defines a parameter with a type and a value | Type string and a Value string
 
 # NET451 & NETSTANDARD_2
 
@@ -50,23 +48,17 @@ In order for the repositories to read data from the appsettings.json file the us
     },
     "interceptors": [
       {
-        "interceptor": {
-          "type": "DotNetToolkit.Repository.Integration.Test.Data.TestRepositoryInterceptor, DotNetToolkit.Repository.Integration.Test",
-          "parameters": [
-            {
-              "parameter": {
-                "type": "System.String",
-                "value": "random param"
-              }
-            },
-            {
-              "parameter": {
-                "type": "System.Boolean",
-                "value": "True"
-              }
-            }
-          ]
-        }
+        "type": "ExampleApplication.TestRepositoryInterceptor, ExampleApplication",
+        "parameters": [
+          {
+            "type": "System.String",
+            "value": "random param"
+          },
+          {
+            "type": "System.Boolean",
+            "value": "True"
+          }
+        ]
       }
     ]
   }
