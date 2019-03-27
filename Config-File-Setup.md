@@ -85,4 +85,4 @@ In order for the repositories to read data from the appsettings.json file the us
 }
 ```
 
-Additionally, element type that is defined in the configuration file can be resolved by using the ConfigurationProvider.SetDefaultFactory.
+Additionally, any element type that is defined in the configuration file can be resolved by using the ConfigurationProvider.SetDefaultFactory.
