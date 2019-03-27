@@ -9,6 +9,7 @@ interceptors | Accepts a collection of interceptor elements |
 parameters | Accepts a collection of parameter elements |
 loggingProvider | Defines a logging provider to use | Type string
 cachingProvider | Defines a caching provider to use | Type string
+mappingProvider | Defines a mapping provider to use | Type string
 
 # NET451 & NETSTANDARD2
 
@@ -65,6 +66,9 @@ In order for the repositories to read data from the appsettings.json file the us
     "cachingProvider": {
       "type": "DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory.InMemoryCacheProvider, DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory",
       "expiry": "00:00:30"
+    },
+    "mappingProvider": {
+      "type": "DotNetToolkit.Repository.Configuration.Mapper.MapperProvider, DotNetToolkit.Repository"
     },
     "interceptors": [
       {
