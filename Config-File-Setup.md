@@ -4,14 +4,20 @@ If you wish to use the configuration files to configure the repositories, please
 
 Element | Description | Attributes
 --------- | ------------ | ------------
-defaultContextFactory | Defines the default repository context factory to use | Type string
+defaultContextFactory | Defines the default repository context factory to use | type
 interceptors | Accepts a collection of interceptor elements |
-parameters | Accepts a collection of parameter elements |
-loggingProvider | Defines a logging provider to use | Type string
-cachingProvider | Defines a caching provider to use | Type string
-mappingProvider | Defines a mapping provider to use | Type string
+loggingProvider | Defines a logging provider to use | type
+cachingProvider | Defines a caching provider to use | type, expiry
+mappingProvider | Defines a mapping provider to use | type
 
-# NET451 & NETSTANDARD2
+Each element can accept a collection of parameters which can be used to construct the type, or a key value collection as well
+
+Element | Description |
+--------- | ------------ |
+parameters | Accepts a collection of parameter elements |
+keyValues | Accepts a collection of key value elements |
+
+# Configuration File Template Example for NET451 & NETSTANDARD2
 
 **App.config**
 In order for the repositories to read data from the App.config the user will need to add a custom section handler and a configuration section:
@@ -24,7 +30,12 @@ In order for the repositories to read data from the App.config the user will nee
     <section name="repository" type="DotNetToolkit.Repository.Internal.ConfigFile.ConfigurationSection, DotNetToolkit.Repository" />
   </configSections>
   <repository>
-    <defaultContextFactory type="DotNetToolkit.Repository.InMemory.Internal.InMemoryRepositoryContextFactory, DotNetToolkit.Repository.InMemory" />
+    <defaultContextFactory type="DotNetToolkit.Repository.InMemory.Internal.InMemoryRepositoryContextFactory, DotNetToolkit.Repository.InMemory">
+      <keyValues>
+        <add key="ignoreTransactionWarning" value="True" />
+        <add key="databaseName" value="__InMemoryDatabaseName__" />
+      </keyValues>
+    </defaultContextFactory>
     <loggingProvider type="DotNetToolkit.Repository.Configuration.Logging.ConsoleLoggerProvider, DotNetToolkit.Repository">
       <parameters>
         <parameter value="Debug" type="DotNetToolkit.Repository.Configuration.Logging.LogLevel, DotNetToolkit.Repository" />
@@ -43,7 +54,7 @@ In order for the repositories to read data from the App.config the user will nee
 </configuration>
 ```
 
-# NET451, NETSTANDARD1.3 & NETSTANDARD2
+# Configuration File Template Example for NET451, NETSTANDARD1.3 & NETSTANDARD2
 
 **appsettings.config**
 In order for the repositories to read data from the appsettings.json file the user will need to add a section to the file:
@@ -52,7 +63,11 @@ In order for the repositories to read data from the appsettings.json file the us
 {
   "repository": {
     "defaultContextFactory": {
-      "type": "DotNetToolkit.Repository.InMemory.Internal.InMemoryRepositoryContextFactory, DotNetToolkit.Repository.InMemory"
+      "type": "DotNetToolkit.Repository.InMemory.Internal.InMemoryRepositoryContextFactory, DotNetToolkit.Repository.InMemory",
+      "keyValues": {
+        "ignoreTransactionWarning": "True",
+        "databaseName": "__InMemoryDatabaseName__"
+      }
     },
     "loggingProvider": {
       "type": "DotNetToolkit.Repository.Configuration.Logging.ConsoleLoggerProvider, DotNetToolkit.Repository",
