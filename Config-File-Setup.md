@@ -41,7 +41,11 @@ In order for the repositories to read data from the App.config the user will nee
         <parameter value="Debug" type="DotNetToolkit.Repository.Configuration.Logging.LogLevel, DotNetToolkit.Repository" />
       </parameters>
     </loggingProvider>
-    <cachingProvider expiry="00:00:30" type="DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory.InMemoryCacheProvider, DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory" />
+    <cachingProvider type="DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory.InMemoryCacheProvider, DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory">
+      <keyValues>
+        <add key="expiry" value="00:00:30" />
+      </keyValues>
+    </cachingProvider>
     <interceptors>
       <interceptor type="DotNetToolkit.Repository.Test.Data.TestRepositoryInterceptor, DotNetToolkit.Repository.Test">
         <parameters>
@@ -80,7 +84,9 @@ In order for the repositories to read data from the appsettings.json file the us
     },
     "cachingProvider": {
       "type": "DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory.InMemoryCacheProvider, DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory",
-      "expiry": "00:00:30"
+      "keyValues": {
+        "expiry": "00:00:30"
+      }
     },
     "mappingProvider": {
       "type": "DotNetToolkit.Repository.Configuration.Mapper.MapperProvider, DotNetToolkit.Repository"
