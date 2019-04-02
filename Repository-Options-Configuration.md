@@ -84,7 +84,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We can also use configuration files (which can be defined with interceptors). For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
+We can also configure the repositories from a configuration file. For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
