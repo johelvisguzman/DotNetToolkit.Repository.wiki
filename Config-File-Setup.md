@@ -40,6 +40,12 @@ In order for the repositories to read data from the App.config the user will nee
 </configuration>
 ```
 
+```csharp
+var options = new RepositoryOptionsBuilder()
+    .UseConfiguration() // it will use the App.config file
+    .Options;
+```
+
 # Configuration File Template Example for NET451, NETSTANDARD1.3 & NETSTANDARD2
 
 **appsettings.config**
@@ -74,6 +80,12 @@ In order for the repositories to read data from the appsettings.json file the us
     ]
   }
 }
+```
+
+```csharp
+var options = new RepositoryOptionsBuilder()
+    .UseConfiguration(Microsoft.Extensions.Configuration.IConfiguration) // it will use a configuration section
+    .Options;
 ```
 
 Additionally, any element type that is defined in the configuration file can be resolved by using the ConfigurationProvider.SetDefaultFactory.
