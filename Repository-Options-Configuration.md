@@ -89,7 +89,6 @@ We can also configure the repositories from a configuration file. For more confi
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
-    .UseConfiguration() // for net451, it will use the App.config file
-    .UseConfiguration(Microsoft.Extensions.Configuration.IConfiguration) // for .netstandard2_0
+    .UseConfiguration()
     .Options;
 ```
