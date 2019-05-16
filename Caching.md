@@ -2,5 +2,6 @@ The DotNetToolkit.Repository also supports the ability for caching queries withi
 
 Currently, the following caching providers are supported by the DotNetToolkit.Repository:
 
-* [DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Microsoft.Caching.Memory)
-* [DotNetToolkit.Repository.Extensions.Caching.Redis](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Caching.Redis)
+* [DotNetToolkit.Repository.Caching.InMemory](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Caching.InMemory)
+* [DotNetToolkit.Repository.Caching.Redis](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Caching.Redis)
+* [DotNetToolkit.Repository.Caching.Memcached](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Caching.Memcached)
