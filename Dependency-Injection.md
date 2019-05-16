@@ -4,3 +4,5 @@ Currently, the following containers are supported by the DotNetToolkit.Repositor
 
 * [DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Microsoft.DependencyInjection)
 * [DotNetToolkit.Repository.Extensions.Unity](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Extensions.Unity)
+
+Additionally, the repositories can be configured using the [RepositoryDependencyResolver](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs) to use an IOC container.
