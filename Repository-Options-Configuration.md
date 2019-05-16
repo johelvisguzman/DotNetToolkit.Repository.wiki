@@ -6,6 +6,7 @@ Currently the following are supported:
 * [DotNetToolkit.Repository.EntityFramework](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFramework)
 * [DotNetToolkit.Repository.EntityFrameworkCore](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
 * [DotNetToolkit.Repository.AdoNet](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AdoNet)
+* [DotNetToolkit.Repository.NHibernate](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.NHibernate)
 * [DotNetToolkit.Repository.InMemory](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)
 * [DotNetToolkit.Repository.Json](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Json)
 * [DotNetToolkit.Repository.Xml](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Xml)
