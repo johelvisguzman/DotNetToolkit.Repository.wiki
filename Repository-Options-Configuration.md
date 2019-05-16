@@ -69,7 +69,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We cab register a caching provider which allows for caching all query results within the repositories.
+We cab register a caching provider which allows for caching all query results within the repositories. For more, please check out the [Caching](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Caching) section to see all caching providers that are included.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
