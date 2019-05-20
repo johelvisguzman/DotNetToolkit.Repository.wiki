@@ -1,5 +1,5 @@
-The repositories can be configured using the RepositoryOptions object, which can use ORM frameworks like Entity Framework.
-The RepositoryOptions object is built using the RepositoryOptionsBuilder. 
+The repositories can be configured using the [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object, which can use ORM frameworks like Entity Framework.
+The [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). 
 
 Currently the following are supported:
 
@@ -61,7 +61,7 @@ namespace ExampleApplicationDemo
 }
 ```
 
-We can even register a logger provider which will output any logging being done in the repositories (this will include logging any raw SQL query string being executed)
+We can even register a logger provider which will output any logging being done in the repositories (this will include logging any raw SQL query string being executed if supported by the context provider)
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
