@@ -1,4 +1,4 @@
-The repositories can be configure using the RepositoryOptions object, which can use ORM frameworks like Entity Framework.
+The repositories can be configured using the RepositoryOptions object, which can use ORM frameworks like Entity Framework.
 The RepositoryOptions object is built using the RepositoryOptionsBuilder. 
 
 Currently the following are supported:
@@ -69,7 +69,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We cab register a caching provider which allows for caching all query results within the repositories. For more, please check out the [Caching](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Caching) section to see all caching providers that are included.
+We can register a caching provider which allows for caching all query results within the repositories. For more, please check out the [Caching](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Caching) section to see all caching providers that are included.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
