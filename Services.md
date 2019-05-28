@@ -1,4 +1,4 @@
-The DotNetToolkit.Repository also supports services and transactions. Services can be used by create an instance of the [Service](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Services/Service.cs) class which will use a [Unit of Work](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Transactions/IUnitOfWork.cs) for each transaction.
+The DotNetToolkit.Repository also supports services and transactions. Services can be used by create an instance of the [Service](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Services/Service.cs) class which will use a [Unit of Work](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Transactions/IUnitOfWork.cs) for each transaction.
 
 # How to use
 
