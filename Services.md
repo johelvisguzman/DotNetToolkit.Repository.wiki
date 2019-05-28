@@ -79,7 +79,7 @@ namespace MyApplicationDemo
 
             // **** Find Items **** 
             
-            customer = service.Find(c=> c.Name.Equals("Random Name"));
+            customer = service.Get(c=> c.Name.Equals("Random Name"));
 			
             // **** Update Items **** 
 
