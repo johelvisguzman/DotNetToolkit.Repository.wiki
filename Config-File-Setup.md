@@ -115,4 +115,4 @@ var options = new RepositoryOptionsBuilder()
 ```
 
 Additionally, any element type that is defined in the configuration file can be resolved by using the 
-[RepositoryDependencyResolver](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs).
+[RepositoryDependencyResolver](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs).
