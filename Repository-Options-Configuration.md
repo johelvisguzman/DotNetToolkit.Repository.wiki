@@ -1,13 +1,13 @@
-The repositories can be configured using the [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object, which can use ORM frameworks like Entity Framework.
-The [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). 
+The repositories can be configured using the [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object, which can use ORM frameworks like Entity Framework.
+The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). 
 
 Currently the following are supported:
 
-* [DotNetToolkit.Repository.EntityFramework](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFramework)
-* [DotNetToolkit.Repository.EntityFrameworkCore](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
-* [DotNetToolkit.Repository.AdoNet](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AdoNet)
-* [DotNetToolkit.Repository.NHibernate](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.NHibernate)
-* [DotNetToolkit.Repository.InMemory](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)
+* [DotNetToolkit.Repository.EntityFramework](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFramework)
+* [DotNetToolkit.Repository.EntityFrameworkCore](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
+* [DotNetToolkit.Repository.AdoNet](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AdoNet)
+* [DotNetToolkit.Repository.NHibernate](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.NHibernate)
+* [DotNetToolkit.Repository.InMemory](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)
 * [DotNetToolkit.Repository.Json](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Json)
 * [DotNetToolkit.Repository.Xml](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Xml)
 
@@ -77,7 +77,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We can register a mapping provider which takes in a data reader object that is returned by an executed SQL query, and maps it into a new entity form. For more, please check out the [Execute Raw Sql Queries](/johelvisguzman/DotNetToolkit.Repository/wiki/Execute-Raw-Sql-Queries) guide.
+We can register a mapping provider which takes in a data reader object that is returned by an executed SQL query, and maps it into a new entity form. For more, please check out the [Execute Raw Sql Queries](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Execute-Raw-Sql-Queries) guide.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
@@ -85,7 +85,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We can also configure the repositories from a configuration file. For more configuration details, please check out the [Config File Setup](/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
+We can also configure the repositories from a configuration file. For more configuration details, please check out the [Config File Setup](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
 
 ```csharp
 var options = new RepositoryOptionsBuilder()
