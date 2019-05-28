@@ -21,9 +21,9 @@ namespace MyApplicationDemo
 }
 ```
 
-Create a [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider to be used (in this example we will be using the in-memory database). The [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). For more configuration details, please check out the [Configuration](/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
+Create a [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider to be used (in this example we will be using the in-memory database). The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). For more configuration details, please check out the [Configuration](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
 
-Additionally, the repositories can also be configured using the [RepositoryDependencyResolver](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs) to use an IOC container.
+Additionally, the repositories can also be configured using the [RepositoryDependencyResolver](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs) to use an IOC container.
 
 ```csharp
 using DotNetToolkit.Repository;
