@@ -15,7 +15,7 @@ namespace MyApplicationDemo
 }
 ```
 
-Create a [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider that can handle transactions (in this example we will be using the in-memory database).
+Create a [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider that can handle transactions (in this example we will be using the [in-memory database](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)).
 
 ```csharp
 using DotNetToolkit.Repository;
@@ -32,14 +32,14 @@ namespace MyApplicationDemo
         {
             // **** Configure Service ****
 	    
-            var uofFactory = new UnitOfWorkFactory(options =>
+            var uowFactory = new UnitOfWorkFactory(options =>
             {
                 options.UseInMemoryDatabase(ignoreTransactionWarning: true);
             });
 
             // **** Create the service for a Customer entity ****
 
-            var service = new Service<Customer>(uofFactory);
+            var service = new Service<Customer>(uowFactory);
         }
     }
 }
@@ -62,14 +62,14 @@ namespace MyApplicationDemo
         {
             // **** Configure Service ****
 	    
-            var uofFactory = new UnitOfWorkFactory(options =>
+            var uowFactory = new UnitOfWorkFactory(options =>
             {
                 options.UseInMemoryDatabase(ignoreTransactionWarning: true);
             });
 
             // **** Create the service for a Customer entity ****
 
-            var service = new Service<Customer>(uofFactory);
+            var service = new Service<Customer>(uowFactory);
 			
             // **** Create Items **** 
 
