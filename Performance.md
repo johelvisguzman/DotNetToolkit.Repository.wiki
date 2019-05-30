@@ -7,297 +7,321 @@ Output from the latest run is:
 
 ``` ini
 
-BenchmarkDotNet=v0.11.2, OS=Windows 10.0.17134.706 (1803/April2018Update/Redstone4)
-Intel Core i7-7700HQ CPU 2.80GHz (Kaby Lake), 1 CPU, 8 logical and 4 physical cores
-Frequency=2742188 Hz, Resolution=364.6723 ns, Timer=TSC
-  [Host] : .NET Framework 4.7.2 (CLR 4.0.30319.42000), 64bit RyuJIT-v4.7.3394.0
+BenchmarkDotNet=v0.11.5, OS=Windows 10.0.17134.765 (1803/April2018Update/Redstone4)
+Intel Core i5-7200U CPU 2.50GHz (Kaby Lake), 1 CPU, 4 logical and 2 physical cores
+Frequency=2648439 Hz, Resolution=377.5809 ns, Timer=TSC
+  [Host] : .NET Framework 4.7.2 (CLR 4.0.30319.42000), 64bit RyuJIT-v4.7.3416.0
 
 
 ```
-|            Provider |                               Method |         Mean | Rank |
-|-------------------- |------------------------------------- |-------------:|-----:|
-|              AdoNet |            FindAllWithDefaultOptions |     3.545 ms |    1 |
-|            InMemory |             FindAllWithPagingOptions |     3.649 ms |    2 |
-|            InMemory |            FindAllWithDefaultOptions |     3.756 ms |    3 |
-|            InMemory |                 FindAllWithPredicate |     4.012 ms |    4 |
-|                 Xml |                 FindAllWithPredicate |     4.291 ms |    5 |
-|                Json |                 FindAllWithPredicate |     4.493 ms |    6 |
-|                 Xml |             FindAllWithPagingOptions |     4.582 ms |    7 |
-|              AdoNet |             FindAllWithPagingOptions |     4.617 ms |    7 |
-|                 Xml |            FindAllWithDefaultOptions |     4.759 ms |    8 |
-|                Json |            FindAllWithDefaultOptions |     4.817 ms |    9 |
-|                Json |             FindAllWithPagingOptions |     5.038 ms |   10 |
-|     EntityFramework |             FindAllWithPagingOptions |     5.463 ms |   11 |
-|              AdoNet |                 FindAllWithPredicate |     6.188 ms |   12 |
-|          NHibernate |                 FindAllWithPredicate |     9.509 ms |   13 |
-|     EntityFramework |            FindAllWithDefaultOptions |     9.673 ms |   14 |
-| EntityFrameworkCore |             FindAllWithPagingOptions |    10.423 ms |   15 |
-|     EntityFramework |                 FindAllWithPredicate |    12.411 ms |   16 |
-|          NHibernate |             FindAllWithPagingOptions |    13.906 ms |   17 |
-|          NHibernate |            FindAllWithDefaultOptions |    15.502 ms |   18 |
-| EntityFrameworkCore |            FindAllWithDefaultOptions |    17.300 ms |   19 |
-| EntityFrameworkCore |                 FindAllWithPredicate |    33.442 ms |   20 |
-|                     |                                      |              |      |
-|            InMemory |                             AddRange |     1.186 ms |    1 |
-|                Json |                             AddRange |     2.665 ms |    2 |
-|                 Xml |                             AddRange |     3.176 ms |    3 |
-|          NHibernate |                             AddRange |     3.817 ms |    4 |
-|                 Xml |                                  Add |     4.360 ms |    5 |
-|     EntityFramework |                             AddRange |     5.490 ms |    6 |
-|              AdoNet |                             AddRange |     5.924 ms |    7 |
-| EntityFrameworkCore |                             AddRange |     6.371 ms |    8 |
-|            InMemory |                                  Add |     6.554 ms |    9 |
-|              AdoNet |                                  Add |    37.412 ms |   10 |
-|          NHibernate |                                  Add |    92.840 ms |   11 |
-|                Json |                                  Add |   171.917 ms |   12 |
-| EntityFrameworkCore |                                  Add |   281.592 ms |   13 |
-|     EntityFramework |                                  Add | 2,387.156 ms |   14 |
-|                     |                                      |              |      |
-|            InMemory |                          DeleteRange |     1.395 ms |    1 |
-|            InMemory |                               Delete |     1.435 ms |    2 |
-|                 Xml |                          DeleteRange |     2.154 ms |    3 |
-|            InMemory |                         DeleteWithId |     2.577 ms |    4 |
-|          NHibernate |                          DeleteRange |     2.811 ms |    5 |
-|          NHibernate |                               Delete |     3.051 ms |    6 |
-|                 Xml |                               Delete |     3.083 ms |    7 |
-|                Json |                               Delete |     3.189 ms |    8 |
-|                Json |                          DeleteRange |     3.461 ms |    9 |
-|              AdoNet |                               Delete |     3.590 ms |   10 |
-|              AdoNet |                          DeleteRange |     3.731 ms |   11 |
-|            InMemory |                  DeleteWithPredicate |     4.329 ms |   12 |
-|                 Xml |                         DeleteWithId |     5.091 ms |   13 |
-|              AdoNet |                  DeleteWithPredicate |     5.099 ms |   13 |
-|     EntityFramework |                          DeleteRange |     6.211 ms |   14 |
-|     EntityFramework |                               Delete |     6.363 ms |   15 |
-|                 Xml |                  DeleteWithPredicate |     6.485 ms |   16 |
-|                Json |                         DeleteWithId |     6.896 ms |   17 |
-|                Json |                  DeleteWithPredicate |     7.195 ms |   18 |
-|     EntityFramework |                         DeleteWithId |     7.569 ms |   19 |
-| EntityFrameworkCore |                               Delete |    10.176 ms |   20 |
-|          NHibernate |                  DeleteWithPredicate |    10.195 ms |   20 |
-| EntityFrameworkCore |                          DeleteRange |    10.829 ms |   21 |
-| EntityFrameworkCore |                         DeleteWithId |    14.942 ms |   22 |
-|              AdoNet |                         DeleteWithId |    15.920 ms |   23 |
-|     EntityFramework |                  DeleteWithPredicate |    18.969 ms |   24 |
-|          NHibernate |                         DeleteWithId |    20.966 ms |   25 |
-| EntityFrameworkCore |                  DeleteWithPredicate |    25.646 ms |   26 |
-|                     |                                      |              |      |
-|            InMemory |                          UpdateRange |     1.570 ms |    1 |
-|            InMemory |                               Update |     2.344 ms |    2 |
-|          NHibernate |                          UpdateRange |     2.910 ms |    3 |
-|                 Xml |                               Update |     3.853 ms |    4 |
-|                Json |                          UpdateRange |     3.860 ms |    4 |
-|                 Xml |                          UpdateRange |     4.383 ms |    5 |
-|                Json |                               Update |     4.590 ms |    6 |
-| EntityFrameworkCore |                          UpdateRange |     5.188 ms |    7 |
-|              AdoNet |                          UpdateRange |     5.433 ms |    8 |
-|     EntityFramework |                          UpdateRange |     5.458 ms |    8 |
-| EntityFrameworkCore |                               Update |     9.774 ms |    9 |
-|              AdoNet |                               Update |    11.670 ms |   10 |
-|     EntityFramework |                               Update |    11.865 ms |   11 |
-|          NHibernate |                               Update |    24.401 ms |   12 |
-|                     |                                      |              |      |
-|            InMemory |                       Async_AddRange |     1.466 ms |    1 |
-|            InMemory |                            Async_Add |     2.301 ms |    2 |
-|                 Xml |                            Async_Add |     3.557 ms |    3 |
-|          NHibernate |                       Async_AddRange |     3.585 ms |    3 |
-|                Json |                            Async_Add |     4.540 ms |    4 |
-|     EntityFramework |                       Async_AddRange |     4.723 ms |    5 |
-|                 Xml |                       Async_AddRange |     5.223 ms |    6 |
-|                Json |                       Async_AddRange |     5.246 ms |    6 |
-| EntityFrameworkCore |                       Async_AddRange |    10.581 ms |    7 |
-|              AdoNet |                       Async_AddRange |    12.638 ms |    8 |
-|              AdoNet |                            Async_Add |    38.519 ms |    9 |
-| EntityFrameworkCore |                            Async_Add |    47.021 ms |   10 |
-|     EntityFramework |                            Async_Add |    49.223 ms |   11 |
-|          NHibernate |                            Async_Add |    72.162 ms |   12 |
-|                     |                                      |              |      |
-|            InMemory |                    Async_UpdateRange |     1.572 ms |    1 |
-|            InMemory |                         Async_Update |     1.953 ms |    2 |
-|     EntityFramework |                         Async_Update |     3.151 ms |    3 |
-|     EntityFramework |                    Async_UpdateRange |     3.688 ms |    4 |
-|                Json |                         Async_Update |     3.823 ms |    5 |
-|          NHibernate |                    Async_UpdateRange |     4.244 ms |    6 |
-|                Json |                    Async_UpdateRange |     4.869 ms |    7 |
-| EntityFrameworkCore |                         Async_Update |     5.764 ms |    8 |
-|                 Xml |                    Async_UpdateRange |     6.294 ms |    9 |
-|                 Xml |                         Async_Update |     6.896 ms |   10 |
-| EntityFrameworkCore |                    Async_UpdateRange |     7.079 ms |   11 |
-|              AdoNet |                    Async_UpdateRange |    11.491 ms |   12 |
-|              AdoNet |                         Async_Update |    12.033 ms |   13 |
-|          NHibernate |                         Async_Update |    41.251 ms |   14 |
-|                     |                                      |              |      |
-|            InMemory |                    Async_DeleteRange |     1.007 ms |    1 |
-|            InMemory |                         Async_Delete |     1.547 ms |    2 |
-|            InMemory |                   Async_DeleteWithId |     1.862 ms |    3 |
-|                 Xml |                         Async_Delete |     2.470 ms |    4 |
-|          NHibernate |                    Async_DeleteRange |     2.692 ms |    5 |
-|                Json |                    Async_DeleteRange |     3.025 ms |    6 |
-|                Json |                         Async_Delete |     3.298 ms |    7 |
-|                 Xml |                    Async_DeleteRange |     3.906 ms |    8 |
-|                Json |                   Async_DeleteWithId |     4.840 ms |    9 |
-|                 Xml |                   Async_DeleteWithId |     5.564 ms |   10 |
-|     EntityFramework |                    Async_DeleteRange |     6.153 ms |   11 |
-|                 Xml |            Async_DeleteWithPredicate |     6.628 ms |   12 |
-|            InMemory |            Async_DeleteWithPredicate |     6.881 ms |   13 |
-|                Json |            Async_DeleteWithPredicate |     8.743 ms |   14 |
-|              AdoNet |                    Async_DeleteRange |    11.702 ms |   15 |
-| EntityFrameworkCore |                         Async_Delete |    11.829 ms |   16 |
-| EntityFrameworkCore |                    Async_DeleteRange |    11.843 ms |   16 |
-|     EntityFramework |                         Async_Delete |    12.254 ms |   17 |
-|          NHibernate |            Async_DeleteWithPredicate |    20.095 ms |   18 |
-|              AdoNet |                         Async_Delete |    21.309 ms |   19 |
-|              AdoNet |            Async_DeleteWithPredicate |    32.882 ms |   20 |
-|              AdoNet |                   Async_DeleteWithId |    36.036 ms |   21 |
-|          NHibernate |                         Async_Delete |    41.896 ms |   22 |
-|     EntityFramework |                   Async_DeleteWithId |    49.975 ms |   23 |
-| EntityFrameworkCore |            Async_DeleteWithPredicate |    60.005 ms |   24 |
-|     EntityFramework |            Async_DeleteWithPredicate |    69.342 ms |   25 |
-| EntityFrameworkCore |                   Async_DeleteWithId |    80.195 ms |   26 |
-|          NHibernate |                   Async_DeleteWithId |   140.228 ms |   27 |
-|                     |                                      |              |      |
-|            InMemory |       ToDictionaryWithDefaultOptions |     3.494 ms |    1 |
-|            InMemory |        ToDictionaryWithPagingOptions |     3.571 ms |    2 |
-|              AdoNet |        ToDictionaryWithPagingOptions |     3.880 ms |    3 |
-|                Json |        ToDictionaryWithPagingOptions |     4.263 ms |    4 |
-|                Json |       ToDictionaryWithDefaultOptions |     4.474 ms |    5 |
-|                 Xml |       ToDictionaryWithDefaultOptions |     4.624 ms |    6 |
-|                 Xml |        ToDictionaryWithPagingOptions |     4.628 ms |    6 |
-|     EntityFramework |        ToDictionaryWithPagingOptions |     5.238 ms |    7 |
-|     EntityFramework |       ToDictionaryWithDefaultOptions |     8.675 ms |    8 |
-|          NHibernate |       ToDictionaryWithDefaultOptions |     9.973 ms |    9 |
-|          NHibernate |        ToDictionaryWithPagingOptions |    11.804 ms |   10 |
-| EntityFrameworkCore |        ToDictionaryWithPagingOptions |    13.972 ms |   11 |
-|              AdoNet |       ToDictionaryWithDefaultOptions |    15.632 ms |   12 |
-| EntityFrameworkCore |       ToDictionaryWithDefaultOptions |    19.950 ms |   13 |
-|                     |                                      |              |      |
-|            InMemory |            GroupByWithDefaultOptions |     3.861 ms |    1 |
-|                 Xml |            GroupByWithDefaultOptions |     4.572 ms |    2 |
-|                Json |             GroupByWithPagingOptions |     4.709 ms |    3 |
-|                Json |            GroupByWithDefaultOptions |     4.713 ms |    3 |
-|            InMemory |             GroupByWithPagingOptions |     5.220 ms |    4 |
-|                 Xml |             GroupByWithPagingOptions |     5.283 ms |    5 |
-|              AdoNet |             GroupByWithPagingOptions |     7.706 ms |    6 |
-|     EntityFramework |            GroupByWithDefaultOptions |     8.904 ms |    7 |
-| EntityFrameworkCore |             GroupByWithPagingOptions |     9.062 ms |    8 |
-|          NHibernate |             GroupByWithPagingOptions |     9.279 ms |    9 |
-| EntityFrameworkCore |            GroupByWithDefaultOptions |     9.485 ms |   10 |
-|     EntityFramework |             GroupByWithPagingOptions |     9.837 ms |   11 |
-|          NHibernate |            GroupByWithDefaultOptions |    11.535 ms |   12 |
-|              AdoNet |            GroupByWithDefaultOptions |    13.441 ms |   13 |
-|                     |                                      |              |      |
-|            InMemory |      Async_FindAllWithDefaultOptions |     3.500 ms |    1 |
-|            InMemory |           Async_FindAllWithPredicate |     3.876 ms |    2 |
-|            InMemory |       Async_FindAllWithPagingOptions |     4.327 ms |    3 |
-|                Json |      Async_FindAllWithDefaultOptions |     4.434 ms |    4 |
-|                 Xml |      Async_FindAllWithDefaultOptions |     4.482 ms |    5 |
-|                Json |       Async_FindAllWithPagingOptions |     4.720 ms |    6 |
-|                 Xml |           Async_FindAllWithPredicate |     4.872 ms |    7 |
-|                Json |           Async_FindAllWithPredicate |     5.070 ms |    8 |
-|                 Xml |       Async_FindAllWithPagingOptions |     5.372 ms |    9 |
-|              AdoNet |      Async_FindAllWithDefaultOptions |     5.397 ms |    9 |
-|              AdoNet |       Async_FindAllWithPagingOptions |     5.651 ms |   10 |
-|     EntityFramework |           Async_FindAllWithPredicate |     5.689 ms |   10 |
-|     EntityFramework |       Async_FindAllWithPagingOptions |     5.998 ms |   11 |
-|     EntityFramework |      Async_FindAllWithDefaultOptions |     6.134 ms |   12 |
-|              AdoNet |           Async_FindAllWithPredicate |     9.171 ms |   13 |
-|          NHibernate |           Async_FindAllWithPredicate |    10.033 ms |   14 |
-|          NHibernate |      Async_FindAllWithDefaultOptions |    13.169 ms |   15 |
-|          NHibernate |       Async_FindAllWithPagingOptions |    15.095 ms |   16 |
-| EntityFrameworkCore |       Async_FindAllWithPagingOptions |    17.518 ms |   17 |
-| EntityFrameworkCore |      Async_FindAllWithDefaultOptions |    20.465 ms |   18 |
-| EntityFrameworkCore |           Async_FindAllWithPredicate |    39.640 ms |   19 |
-|                     |                                      |              |      |
-|            InMemory |       Async_GroupByWithPagingOptions |     3.761 ms |    1 |
-|            InMemory |      Async_GroupByWithDefaultOptions |     3.792 ms |    1 |
-|                 Xml |      Async_GroupByWithDefaultOptions |     4.479 ms |    2 |
-|                Json |       Async_GroupByWithPagingOptions |     4.556 ms |    3 |
-|                Json |      Async_GroupByWithDefaultOptions |     4.838 ms |    4 |
-|                 Xml |       Async_GroupByWithPagingOptions |     4.875 ms |    4 |
-|     EntityFramework |       Async_GroupByWithPagingOptions |     5.592 ms |    5 |
-|              AdoNet |       Async_GroupByWithPagingOptions |     5.940 ms |    6 |
-|     EntityFramework |      Async_GroupByWithDefaultOptions |     6.788 ms |    7 |
-|          NHibernate |      Async_GroupByWithDefaultOptions |     9.352 ms |    8 |
-|          NHibernate |       Async_GroupByWithPagingOptions |     9.384 ms |    8 |
-| EntityFrameworkCore |      Async_GroupByWithDefaultOptions |    10.593 ms |    9 |
-| EntityFrameworkCore |       Async_GroupByWithPagingOptions |    13.786 ms |   10 |
-|              AdoNet |      Async_GroupByWithDefaultOptions |    15.265 ms |   11 |
-|                     |                                      |              |      |
-|            InMemory | Async_ToDictionaryWithDefaultOptions |     4.293 ms |    1 |
-|            InMemory |  Async_ToDictionaryWithPagingOptions |     4.409 ms |    2 |
-|                 Xml | Async_ToDictionaryWithDefaultOptions |     4.427 ms |    2 |
-|                Json |  Async_ToDictionaryWithPagingOptions |     5.001 ms |    3 |
-|                 Xml |  Async_ToDictionaryWithPagingOptions |     5.162 ms |    4 |
-|                Json | Async_ToDictionaryWithDefaultOptions |     5.656 ms |    5 |
-|              AdoNet |  Async_ToDictionaryWithPagingOptions |     5.826 ms |    6 |
-|     EntityFramework |  Async_ToDictionaryWithPagingOptions |     7.841 ms |    7 |
-| EntityFrameworkCore |  Async_ToDictionaryWithPagingOptions |    10.102 ms |    8 |
-|          NHibernate |  Async_ToDictionaryWithPagingOptions |    10.125 ms |    8 |
-|          NHibernate | Async_ToDictionaryWithDefaultOptions |    11.509 ms |    9 |
-|     EntityFramework | Async_ToDictionaryWithDefaultOptions |    18.055 ms |   10 |
-|              AdoNet | Async_ToDictionaryWithDefaultOptions |    20.043 ms |   11 |
-| EntityFrameworkCore | Async_ToDictionaryWithDefaultOptions |    24.843 ms |   12 |
-|                     |                                      |              |      |
-|          NHibernate |               FindWithDefaultOptions |           NA |    ? |
-|          NHibernate |                FindWithPagingOptions |           NA |    ? |
-|            InMemory |                           FindWithId |     1.615 ms |    1 |
-|            InMemory |                    FindWithPredicate |     2.553 ms |    2 |
-|                 Xml |                           FindWithId |     2.732 ms |    3 |
-|            InMemory |                FindWithPagingOptions |     2.814 ms |    4 |
-|                Json |                           FindWithId |     2.946 ms |    5 |
-|              AdoNet |                           FindWithId |     3.038 ms |    6 |
-|            InMemory |               FindWithDefaultOptions |     3.294 ms |    7 |
-|     EntityFramework |                FindWithPagingOptions |     3.469 ms |    8 |
-|     EntityFramework |                           FindWithId |     3.670 ms |    9 |
-|                Json |                FindWithPagingOptions |     3.704 ms |    9 |
-|                Json |               FindWithDefaultOptions |     3.713 ms |    9 |
-|                 Xml |               FindWithDefaultOptions |     3.768 ms |   10 |
-|              AdoNet |                FindWithPagingOptions |     3.788 ms |   10 |
-|                 Xml |                    FindWithPredicate |     3.846 ms |   11 |
-|                Json |                    FindWithPredicate |     4.302 ms |   12 |
-| EntityFrameworkCore |                           FindWithId |     5.018 ms |   13 |
-|                 Xml |                FindWithPagingOptions |     5.203 ms |   14 |
-|              AdoNet |               FindWithDefaultOptions |     6.051 ms |   15 |
-|     EntityFramework |                    FindWithPredicate |     6.143 ms |   16 |
-| EntityFrameworkCore |                FindWithPagingOptions |     6.393 ms |   17 |
-|          NHibernate |                           FindWithId |     7.092 ms |   18 |
-|          NHibernate |                    FindWithPredicate |    11.587 ms |   19 |
-|              AdoNet |                    FindWithPredicate |    13.305 ms |   20 |
-|     EntityFramework |               FindWithDefaultOptions |    25.229 ms |   21 |
-| EntityFrameworkCore |                    FindWithPredicate |    43.060 ms |   22 |
-| EntityFrameworkCore |               FindWithDefaultOptions |    45.521 ms |   23 |
-|                     |                                      |              |      |
-|          NHibernate |         Async_FindWithDefaultOptions |           NA |    ? |
-|          NHibernate |          Async_FindWithPagingOptions |           NA |    ? |
-|            InMemory |                     Async_FindWithId |     1.074 ms |    1 |
-|            InMemory |          Async_FindWithPagingOptions |     2.454 ms |    2 |
-|            InMemory |         Async_FindWithDefaultOptions |     2.759 ms |    3 |
-|                Json |                     Async_FindWithId |     2.875 ms |    4 |
-|                 Xml |                     Async_FindWithId |     2.980 ms |    5 |
-|            InMemory |              Async_FindWithPredicate |     3.313 ms |    6 |
-|     EntityFramework |                     Async_FindWithId |     3.463 ms |    7 |
-|                Json |          Async_FindWithPagingOptions |     3.791 ms |    8 |
-|                 Xml |              Async_FindWithPredicate |     3.951 ms |    9 |
-|                 Xml |          Async_FindWithPagingOptions |     4.069 ms |   10 |
-|     EntityFramework |         Async_FindWithDefaultOptions |     4.071 ms |   10 |
-|                Json |              Async_FindWithPredicate |     4.137 ms |   11 |
-|                Json |         Async_FindWithDefaultOptions |     4.144 ms |   11 |
-|                 Xml |         Async_FindWithDefaultOptions |     4.153 ms |   11 |
-|              AdoNet |                     Async_FindWithId |     4.788 ms |   12 |
-|          NHibernate |                     Async_FindWithId |     5.540 ms |   13 |
-|              AdoNet |          Async_FindWithPagingOptions |     5.579 ms |   13 |
-| EntityFrameworkCore |                     Async_FindWithId |     5.879 ms |   14 |
-| EntityFrameworkCore |          Async_FindWithPagingOptions |     5.896 ms |   14 |
-|     EntityFramework |          Async_FindWithPagingOptions |     5.938 ms |   14 |
-|              AdoNet |         Async_FindWithDefaultOptions |     7.995 ms |   15 |
-|          NHibernate |              Async_FindWithPredicate |     8.793 ms |   16 |
-| EntityFrameworkCore |              Async_FindWithPredicate |    14.515 ms |   17 |
-|              AdoNet |              Async_FindWithPredicate |    15.652 ms |   18 |
-| EntityFrameworkCore |         Async_FindWithDefaultOptions |    16.082 ms |   19 |
-|     EntityFramework |              Async_FindWithPredicate |    16.202 ms |   19 |
+|            Provider |                                 Method |         Mean | Rank |
+|-------------------- |--------------------------------------- |-------------:|-----:|
+|            **InMemory** |                                    **Add** |    **25.360 ms** |    **2** |
+|                **Json** |                                    **Add** |   **268.291 ms** |    **5** |
+|                 **Xml** |                                    **Add** |     **4.301 ms** |    **1** |
+|              **AdoNet** |                                    **Add** |    **34.898 ms** |    **3** |
+|          **NHibernate** |                                    **Add** |   **186.569 ms** |    **4** |
+|     **EntityFramework** |                                    **Add** | **3,539.766 ms** |    **7** |
+| **EntityFrameworkCore** |                                    **Add** | **1,575.581 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |                               **AddRange** |     **7.436 ms** |    **4** |
+|                **Json** |                               **AddRange** |    **11.545 ms** |    **6** |
+|                 **Xml** |                               **AddRange** |     **6.135 ms** |    **3** |
+|              **AdoNet** |                               **AddRange** |     **3.014 ms** |    **1** |
+|          **NHibernate** |                               **AddRange** |    **19.236 ms** |    **7** |
+|     **EntityFramework** |                               **AddRange** |     **5.170 ms** |    **2** |
+| **EntityFrameworkCore** |                               **AddRange** |     **9.814 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                                 **Delete** |     **2.359 ms** |    **2** |
+|                **Json** |                                 **Delete** |    **10.748 ms** |    **6** |
+|                 **Xml** |                                 **Delete** |     **3.099 ms** |    **3** |
+|              **AdoNet** |                                 **Delete** |     **1.971 ms** |    **1** |
+|          **NHibernate** |                                 **Delete** |     **7.136 ms** |    **5** |
+|     **EntityFramework** |                                 **Delete** |     **5.695 ms** |    **4** |
+| **EntityFrameworkCore** |                                 **Delete** |    **14.604 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                            **DeleteRange** |     **1.252 ms** |    **1** |
+|                **Json** |                            **DeleteRange** |     **7.387 ms** |    **6** |
+|                 **Xml** |                            **DeleteRange** |     **4.445 ms** |    **4** |
+|              **AdoNet** |                            **DeleteRange** |     **1.841 ms** |    **2** |
+|          **NHibernate** |                            **DeleteRange** |     **2.485 ms** |    **3** |
+|     **EntityFramework** |                            **DeleteRange** |     **5.263 ms** |    **5** |
+| **EntityFrameworkCore** |                            **DeleteRange** |    **18.406 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                           **DeleteWithId** |     **6.983 ms** |    **2** |
+|                **Json** |                           **DeleteWithId** |    **14.291 ms** |    **5** |
+|                 **Xml** |                           **DeleteWithId** |     **4.995 ms** |    **1** |
+|              **AdoNet** |                           **DeleteWithId** |     **7.991 ms** |    **3** |
+|          **NHibernate** |                           **DeleteWithId** |    **28.710 ms** |    **7** |
+|     **EntityFramework** |                           **DeleteWithId** |    **10.181 ms** |    **4** |
+| **EntityFrameworkCore** |                           **DeleteWithId** |    **19.993 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |                    **DeleteWithPredicate** |     **7.937 ms** |    **3** |
+|                **Json** |                    **DeleteWithPredicate** |     **7.234 ms** |    **1** |
+|                 **Xml** |                    **DeleteWithPredicate** |     **9.502 ms** |    **4** |
+|              **AdoNet** |                    **DeleteWithPredicate** |     **7.686 ms** |    **2** |
+|          **NHibernate** |                    **DeleteWithPredicate** |    **14.681 ms** |    **5** |
+|     **EntityFramework** |                    **DeleteWithPredicate** |    **20.715 ms** |    **6** |
+| **EntityFrameworkCore** |                    **DeleteWithPredicate** |    **33.373 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                                 **Update** |     **3.380 ms** |    **1** |
+|                **Json** |                                 **Update** |     **6.389 ms** |    **4** |
+|                 **Xml** |                                 **Update** |     **5.974 ms** |    **3** |
+|              **AdoNet** |                                 **Update** |     **5.911 ms** |    **2** |
+|          **NHibernate** |                                 **Update** |    **28.875 ms** |    **7** |
+|     **EntityFramework** |                                 **Update** |    **11.563 ms** |    **6** |
+| **EntityFrameworkCore** |                                 **Update** |    **10.588 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                            **UpdateRange** |     **3.712 ms** |    **4** |
+|                **Json** |                            **UpdateRange** |     **4.163 ms** |    **5** |
+|                 **Xml** |                            **UpdateRange** |     **3.478 ms** |    **2** |
+|              **AdoNet** |                            **UpdateRange** |     **3.554 ms** |    **3** |
+|          **NHibernate** |                            **UpdateRange** |     **2.603 ms** |    **1** |
+|     **EntityFramework** |                            **UpdateRange** |     **5.488 ms** |    **6** |
+| **EntityFrameworkCore** |                            **UpdateRange** |     **7.007 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                             **FindWithId** |     **1.204 ms** |    **1** |
+|                **Json** |                             **FindWithId** |     **2.891 ms** |    **4** |
+|                 **Xml** |                             **FindWithId** |     **1.895 ms** |    **2** |
+|              **AdoNet** |                             **FindWithId** |     **2.128 ms** |    **3** |
+|          **NHibernate** |                             **FindWithId** |     **5.277 ms** |    **6** |
+|     **EntityFramework** |                             **FindWithId** |     **3.010 ms** |    **5** |
+| **EntityFrameworkCore** |                             **FindWithId** |     **7.598 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                      **FindWithPredicate** |     **8.078 ms** |    **3** |
+|                **Json** |                      **FindWithPredicate** |     **7.512 ms** |    **2** |
+|                 **Xml** |                      **FindWithPredicate** |     **4.931 ms** |    **1** |
+|              **AdoNet** |                      **FindWithPredicate** |     **9.123 ms** |    **5** |
+|          **NHibernate** |                      **FindWithPredicate** |    **17.666 ms** |    **6** |
+|     **EntityFramework** |                      **FindWithPredicate** |     **8.665 ms** |    **4** |
+| **EntityFrameworkCore** |                      **FindWithPredicate** |    **58.629 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |               **FindWithPredicateOptions** |     **6.524 ms** |    **3** |
+|                **Json** |               **FindWithPredicateOptions** |     **4.865 ms** |    **2** |
+|                 **Xml** |               **FindWithPredicateOptions** |     **2.519 ms** |    **1** |
+|              **AdoNet** |               **FindWithPredicateOptions** |     **8.113 ms** |    **4** |
+|          **NHibernate** |               **FindWithPredicateOptions** |           **NA** |    **?** |
+|     **EntityFramework** |               **FindWithPredicateOptions** |    **18.053 ms** |    **5** |
+| **EntityFrameworkCore** |               **FindWithPredicateOptions** |    **63.096 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |                  **FindWithPagingOptions** |     **6.079 ms** |    **4** |
+|                **Json** |                  **FindWithPagingOptions** |     **4.932 ms** |    **2** |
+|                 **Xml** |                  **FindWithPagingOptions** |     **5.996 ms** |    **3** |
+|              **AdoNet** |                  **FindWithPagingOptions** |     **3.922 ms** |    **1** |
+|          **NHibernate** |                  **FindWithPagingOptions** |           **NA** |    **?** |
+|     **EntityFramework** |                  **FindWithPagingOptions** |     **6.610 ms** |    **6** |
+| **EntityFrameworkCore** |                  **FindWithPagingOptions** |     **6.269 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                   **FindAllWithPredicate** |     **7.083 ms** |    **3** |
+|                **Json** |                   **FindAllWithPredicate** |     **8.602 ms** |    **5** |
+|                 **Xml** |                   **FindAllWithPredicate** |     **7.824 ms** |    **4** |
+|              **AdoNet** |                   **FindAllWithPredicate** |     **5.574 ms** |    **1** |
+|          **NHibernate** |                   **FindAllWithPredicate** |    **11.823 ms** |    **6** |
+|     **EntityFramework** |                   **FindAllWithPredicate** |     **6.274 ms** |    **2** |
+| **EntityFrameworkCore** |                   **FindAllWithPredicate** |    **41.442 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |            **FindAllWithPredicateOptions** |     **3.259 ms** |    **1** |
+|                **Json** |            **FindAllWithPredicateOptions** |     **5.367 ms** |    **3** |
+|                 **Xml** |            **FindAllWithPredicateOptions** |     **5.752 ms** |    **4** |
+|              **AdoNet** |            **FindAllWithPredicateOptions** |     **3.565 ms** |    **2** |
+|          **NHibernate** |            **FindAllWithPredicateOptions** |    **16.760 ms** |    **6** |
+|     **EntityFramework** |            **FindAllWithPredicateOptions** |     **6.643 ms** |    **5** |
+| **EntityFrameworkCore** |            **FindAllWithPredicateOptions** |    **22.790 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |               **FindAllWithPagingOptions** |     **3.088 ms** |    **1** |
+|                **Json** |               **FindAllWithPagingOptions** |     **6.078 ms** |    **5** |
+|                 **Xml** |               **FindAllWithPagingOptions** |     **5.744 ms** |    **4** |
+|              **AdoNet** |               **FindAllWithPagingOptions** |     **4.586 ms** |    **2** |
+|          **NHibernate** |               **FindAllWithPagingOptions** |    **26.524 ms** |    **7** |
+|     **EntityFramework** |               **FindAllWithPagingOptions** |     **5.662 ms** |    **3** |
+| **EntityFrameworkCore** |               **FindAllWithPagingOptions** |    **13.660 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |       **ToDictionaryWithPredicateOptions** |    **11.721 ms** |    **3** |
+|                **Json** |       **ToDictionaryWithPredicateOptions** |     **5.003 ms** |    **2** |
+|                 **Xml** |       **ToDictionaryWithPredicateOptions** |     **4.285 ms** |    **1** |
+|              **AdoNet** |       **ToDictionaryWithPredicateOptions** |    **13.031 ms** |    **5** |
+|          **NHibernate** |       **ToDictionaryWithPredicateOptions** |    **11.613 ms** |    **3** |
+|     **EntityFramework** |       **ToDictionaryWithPredicateOptions** |    **12.592 ms** |    **4** |
+| **EntityFrameworkCore** |       **ToDictionaryWithPredicateOptions** |    **46.141 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |          **ToDictionaryWithPagingOptions** |     **5.345 ms** |    **2** |
+|                **Json** |          **ToDictionaryWithPagingOptions** |     **9.529 ms** |    **4** |
+|                 **Xml** |          **ToDictionaryWithPagingOptions** |     **4.049 ms** |    **1** |
+|              **AdoNet** |          **ToDictionaryWithPagingOptions** |     **4.024 ms** |    **1** |
+|          **NHibernate** |          **ToDictionaryWithPagingOptions** |    **15.271 ms** |    **5** |
+|     **EntityFramework** |          **ToDictionaryWithPagingOptions** |     **9.251 ms** |    **3** |
+| **EntityFrameworkCore** |          **ToDictionaryWithPagingOptions** |    **20.332 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |            **GroupByWithPredicateOptions** |    **15.846 ms** |    **5** |
+|                **Json** |            **GroupByWithPredicateOptions** |     **4.857 ms** |    **2** |
+|                 **Xml** |            **GroupByWithPredicateOptions** |     **4.742 ms** |    **1** |
+|              **AdoNet** |            **GroupByWithPredicateOptions** |     **5.037 ms** |    **3** |
+|          **NHibernate** |            **GroupByWithPredicateOptions** |    **13.809 ms** |    **4** |
+|     **EntityFramework** |            **GroupByWithPredicateOptions** |     **4.701 ms** |    **1** |
+| **EntityFrameworkCore** |            **GroupByWithPredicateOptions** |    **13.767 ms** |    **4** |
+|                     |                                        |              |      |
+|            **InMemory** |               **GroupByWithPagingOptions** |     **6.636 ms** |    **4** |
+|                **Json** |               **GroupByWithPagingOptions** |     **4.680 ms** |    **2** |
+|                 **Xml** |               **GroupByWithPagingOptions** |     **3.677 ms** |    **1** |
+|              **AdoNet** |               **GroupByWithPagingOptions** |     **5.316 ms** |    **3** |
+|          **NHibernate** |               **GroupByWithPagingOptions** |    **15.502 ms** |    **7** |
+|     **EntityFramework** |               **GroupByWithPagingOptions** |    **11.389 ms** |    **6** |
+| **EntityFrameworkCore** |               **GroupByWithPagingOptions** |    **11.026 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                              **Async_Add** |    **22.025 ms** |    **3** |
+|                **Json** |                              **Async_Add** |     **6.085 ms** |    **2** |
+|                 **Xml** |                              **Async_Add** |     **3.386 ms** |    **1** |
+|              **AdoNet** |                              **Async_Add** |    **27.934 ms** |    **4** |
+|          **NHibernate** |                              **Async_Add** |   **126.655 ms** |    **7** |
+|     **EntityFramework** |                              **Async_Add** |    **70.562 ms** |    **6** |
+| **EntityFrameworkCore** |                              **Async_Add** |    **65.095 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                         **Async_AddRange** |    **11.423 ms** |    **7** |
+|                **Json** |                         **Async_AddRange** |     **3.285 ms** |    **1** |
+|                 **Xml** |                         **Async_AddRange** |     **3.654 ms** |    **2** |
+|              **AdoNet** |                         **Async_AddRange** |     **5.627 ms** |    **4** |
+|          **NHibernate** |                         **Async_AddRange** |     **3.880 ms** |    **3** |
+|     **EntityFramework** |                         **Async_AddRange** |     **7.528 ms** |    **5** |
+| **EntityFrameworkCore** |                         **Async_AddRange** |    **11.113 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |                           **Async_Update** |     **7.793 ms** |    **4** |
+|                **Json** |                           **Async_Update** |     **3.934 ms** |    **1** |
+|                 **Xml** |                           **Async_Update** |     **4.261 ms** |    **3** |
+|              **AdoNet** |                           **Async_Update** |     **4.220 ms** |    **3** |
+|          **NHibernate** |                           **Async_Update** |    **47.519 ms** |    **6** |
+|     **EntityFramework** |                           **Async_Update** |     **4.176 ms** |    **2** |
+| **EntityFrameworkCore** |                           **Async_Update** |     **8.488 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                      **Async_UpdateRange** |    **10.274 ms** |    **7** |
+|                **Json** |                      **Async_UpdateRange** |     **4.895 ms** |    **4** |
+|                 **Xml** |                      **Async_UpdateRange** |     **3.730 ms** |    **2** |
+|              **AdoNet** |                      **Async_UpdateRange** |     **5.397 ms** |    **5** |
+|          **NHibernate** |                      **Async_UpdateRange** |     **3.214 ms** |    **1** |
+|     **EntityFramework** |                      **Async_UpdateRange** |     **4.243 ms** |    **3** |
+| **EntityFrameworkCore** |                      **Async_UpdateRange** |     **5.620 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |                           **Async_Delete** |    **12.076 ms** |    **3** |
+|                **Json** |                           **Async_Delete** |     **3.456 ms** |    **1** |
+|                 **Xml** |                           **Async_Delete** |     **3.691 ms** |    **2** |
+|              **AdoNet** |                           **Async_Delete** |    **17.547 ms** |    **6** |
+|          **NHibernate** |                           **Async_Delete** |    **58.069 ms** |    **7** |
+|     **EntityFramework** |                           **Async_Delete** |    **16.955 ms** |    **5** |
+| **EntityFrameworkCore** |                           **Async_Delete** |    **15.113 ms** |    **4** |
+|                     |                                        |              |      |
+|            **InMemory** |                      **Async_DeleteRange** |    **10.329 ms** |    **6** |
+|                **Json** |                      **Async_DeleteRange** |     **6.041 ms** |    **3** |
+|                 **Xml** |                      **Async_DeleteRange** |     **2.600 ms** |    **1** |
+|              **AdoNet** |                      **Async_DeleteRange** |     **6.534 ms** |    **4** |
+|          **NHibernate** |                      **Async_DeleteRange** |     **3.189 ms** |    **2** |
+|     **EntityFramework** |                      **Async_DeleteRange** |     **8.517 ms** |    **5** |
+| **EntityFrameworkCore** |                      **Async_DeleteRange** |    **12.832 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                     **Async_DeleteWithId** |    **31.303 ms** |    **4** |
+|                **Json** |                     **Async_DeleteWithId** |     **4.629 ms** |    **1** |
+|                 **Xml** |                     **Async_DeleteWithId** |     **8.618 ms** |    **2** |
+|              **AdoNet** |                     **Async_DeleteWithId** |    **24.561 ms** |    **3** |
+|          **NHibernate** |                     **Async_DeleteWithId** |   **189.839 ms** |    **7** |
+|     **EntityFramework** |                     **Async_DeleteWithId** |    **59.147 ms** |    **5** |
+| **EntityFrameworkCore** |                     **Async_DeleteWithId** |   **108.631 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |              **Async_DeleteWithPredicate** |    **27.234 ms** |    **4** |
+|                **Json** |              **Async_DeleteWithPredicate** |     **8.463 ms** |    **2** |
+|                 **Xml** |              **Async_DeleteWithPredicate** |     **8.066 ms** |    **1** |
+|              **AdoNet** |              **Async_DeleteWithPredicate** |    **18.044 ms** |    **3** |
+|          **NHibernate** |              **Async_DeleteWithPredicate** |    **31.535 ms** |    **5** |
+|     **EntityFramework** |              **Async_DeleteWithPredicate** |    **87.036 ms** |    **6** |
+| **EntityFrameworkCore** |              **Async_DeleteWithPredicate** |    **88.847 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |                       **Async_FindWithId** |     **2.039 ms** |    **1** |
+|                **Json** |                       **Async_FindWithId** |     **4.064 ms** |    **4** |
+|                 **Xml** |                       **Async_FindWithId** |     **2.818 ms** |    **3** |
+|              **AdoNet** |                       **Async_FindWithId** |     **2.599 ms** |    **2** |
+|          **NHibernate** |                       **Async_FindWithId** |     **7.317 ms** |    **7** |
+|     **EntityFramework** |                       **Async_FindWithId** |     **6.467 ms** |    **6** |
+| **EntityFrameworkCore** |                       **Async_FindWithId** |     **5.317 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |                **Async_FindWithPredicate** |    **17.759 ms** |    **7** |
+|                **Json** |                **Async_FindWithPredicate** |     **3.319 ms** |    **1** |
+|                 **Xml** |                **Async_FindWithPredicate** |     **3.421 ms** |    **2** |
+|              **AdoNet** |                **Async_FindWithPredicate** |     **8.464 ms** |    **3** |
+|          **NHibernate** |                **Async_FindWithPredicate** |    **13.076 ms** |    **5** |
+|     **EntityFramework** |                **Async_FindWithPredicate** |    **10.156 ms** |    **4** |
+| **EntityFrameworkCore** |                **Async_FindWithPredicate** |    **16.933 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |          **Async_FindWithPreicateOptions** |     **8.009 ms** |    **4** |
+|                **Json** |          **Async_FindWithPreicateOptions** |     **3.415 ms** |    **1** |
+|                 **Xml** |          **Async_FindWithPreicateOptions** |     **5.361 ms** |    **3** |
+|              **AdoNet** |          **Async_FindWithPreicateOptions** |     **3.521 ms** |    **2** |
+|          **NHibernate** |          **Async_FindWithPreicateOptions** |           **NA** |    **?** |
+|     **EntityFramework** |          **Async_FindWithPreicateOptions** |     **3.385 ms** |    **1** |
+| **EntityFrameworkCore** |          **Async_FindWithPreicateOptions** |    **17.178 ms** |    **5** |
+|                     |                                        |              |      |
+|            **InMemory** |            **Async_FindWithPagingOptions** |     **6.030 ms** |    **3** |
+|                **Json** |            **Async_FindWithPagingOptions** |     **6.235 ms** |    **4** |
+|                 **Xml** |            **Async_FindWithPagingOptions** |     **6.809 ms** |    **5** |
+|              **AdoNet** |            **Async_FindWithPagingOptions** |     **4.276 ms** |    **2** |
+|          **NHibernate** |            **Async_FindWithPagingOptions** |           **NA** |    **?** |
+|     **EntityFramework** |            **Async_FindWithPagingOptions** |     **3.621 ms** |    **1** |
+| **EntityFrameworkCore** |            **Async_FindWithPagingOptions** |     **9.150 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |             **Async_FindAllWithPredicate** |    **11.597 ms** |    **5** |
+|                **Json** |             **Async_FindAllWithPredicate** |     **4.612 ms** |    **3** |
+|                 **Xml** |             **Async_FindAllWithPredicate** |     **4.413 ms** |    **1** |
+|              **AdoNet** |             **Async_FindAllWithPredicate** |     **4.519 ms** |    **2** |
+|          **NHibernate** |             **Async_FindAllWithPredicate** |    **12.968 ms** |    **6** |
+|     **EntityFramework** |             **Async_FindAllWithPredicate** |     **8.363 ms** |    **4** |
+| **EntityFrameworkCore** |             **Async_FindAllWithPredicate** |    **58.437 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |      **Async_FindAllWithPredicateOptions** |     **6.632 ms** |    **5** |
+|                **Json** |      **Async_FindAllWithPredicateOptions** |     **5.020 ms** |    **3** |
+|                 **Xml** |      **Async_FindAllWithPredicateOptions** |     **4.567 ms** |    **2** |
+|              **AdoNet** |      **Async_FindAllWithPredicateOptions** |     **3.726 ms** |    **1** |
+|          **NHibernate** |      **Async_FindAllWithPredicateOptions** |    **12.890 ms** |    **6** |
+|     **EntityFramework** |      **Async_FindAllWithPredicateOptions** |     **6.196 ms** |    **4** |
+| **EntityFrameworkCore** |      **Async_FindAllWithPredicateOptions** |    **20.500 ms** |    **7** |
+|                     |                                        |              |      |
+|            **InMemory** |         **Async_FindAllWithPagingOptions** |     **5.324 ms** |    **4** |
+|                **Json** |         **Async_FindAllWithPagingOptions** |     **5.192 ms** |    **3** |
+|                 **Xml** |         **Async_FindAllWithPagingOptions** |     **5.002 ms** |    **2** |
+|              **AdoNet** |         **Async_FindAllWithPagingOptions** |     **3.904 ms** |    **1** |
+|          **NHibernate** |         **Async_FindAllWithPagingOptions** |    **15.201 ms** |    **7** |
+|     **EntityFramework** |         **Async_FindAllWithPagingOptions** |     **8.904 ms** |    **5** |
+| **EntityFrameworkCore** |         **Async_FindAllWithPagingOptions** |     **9.877 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |      **Async_GroupByWithPredicateOptions** |    **15.292 ms** |    **6** |
+|                **Json** |      **Async_GroupByWithPredicateOptions** |     **7.293 ms** |    **3** |
+|                 **Xml** |      **Async_GroupByWithPredicateOptions** |     **4.365 ms** |    **1** |
+|              **AdoNet** |      **Async_GroupByWithPredicateOptions** |    **10.760 ms** |    **5** |
+|          **NHibernate** |      **Async_GroupByWithPredicateOptions** |    **16.714 ms** |    **7** |
+|     **EntityFramework** |      **Async_GroupByWithPredicateOptions** |     **7.030 ms** |    **2** |
+| **EntityFrameworkCore** |      **Async_GroupByWithPredicateOptions** |    **10.355 ms** |    **4** |
+|                     |                                        |              |      |
+|            **InMemory** |         **Async_GroupByWithPagingOptions** |     **8.884 ms** |    **4** |
+|                **Json** |         **Async_GroupByWithPagingOptions** |     **3.629 ms** |    **1** |
+|                 **Xml** |         **Async_GroupByWithPagingOptions** |     **8.861 ms** |    **4** |
+|              **AdoNet** |         **Async_GroupByWithPagingOptions** |     **4.107 ms** |    **2** |
+|          **NHibernate** |         **Async_GroupByWithPagingOptions** |     **9.749 ms** |    **5** |
+|     **EntityFramework** |         **Async_GroupByWithPagingOptions** |     **6.625 ms** |    **3** |
+| **EntityFrameworkCore** |         **Async_GroupByWithPagingOptions** |    **12.038 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** | **Async_ToDictionaryWithPredicateOptions** |    **30.262 ms** |    **7** |
+|                **Json** | **Async_ToDictionaryWithPredicateOptions** |     **4.767 ms** |    **1** |
+|                 **Xml** | **Async_ToDictionaryWithPredicateOptions** |     **5.964 ms** |    **2** |
+|              **AdoNet** | **Async_ToDictionaryWithPredicateOptions** |    **12.910 ms** |    **3** |
+|          **NHibernate** | **Async_ToDictionaryWithPredicateOptions** |    **19.875 ms** |    **5** |
+|     **EntityFramework** | **Async_ToDictionaryWithPredicateOptions** |    **18.958 ms** |    **4** |
+| **EntityFrameworkCore** | **Async_ToDictionaryWithPredicateOptions** |    **26.169 ms** |    **6** |
+|                     |                                        |              |      |
+|            **InMemory** |    **Async_ToDictionaryWithPagingOptions** |     **4.987 ms** |    **2** |
+|                **Json** |    **Async_ToDictionaryWithPagingOptions** |     **4.634 ms** |    **1** |
+|                 **Xml** |    **Async_ToDictionaryWithPagingOptions** |     **5.076 ms** |    **3** |
+|              **AdoNet** |    **Async_ToDictionaryWithPagingOptions** |     **7.664 ms** |    **4** |
+|          **NHibernate** |    **Async_ToDictionaryWithPagingOptions** |    **15.203 ms** |    **7** |
+|     **EntityFramework** |    **Async_ToDictionaryWithPagingOptions** |    **10.683 ms** |    **5** |
+| **EntityFrameworkCore** |    **Async_ToDictionaryWithPagingOptions** |    **11.508 ms** |    **6** |
 
 Benchmarks with issues:
-  Repository_Find_Benchmarks.FindWithDefaultOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
+  Repository_Find_Benchmarks.FindWithPredicateOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
   Repository_Find_Benchmarks.FindWithPagingOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
-  Repository_Find_Benchmarks.Async_FindWithDefaultOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
+  Repository_Find_Benchmarks.Async_FindWithPreicateOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
   Repository_Find_Benchmarks.Async_FindWithPagingOptions: Dry(Force=True, Toolchain=InProcessToolchain, IterationCount=1, LaunchCount=1, RunStrategy=ColdStart, UnrollFactor=1, WarmupCount=1) [Provider=NHibernate]
