@@ -15,7 +15,7 @@ namespace MyApplicationDemo
 }
 ```
 
-Create a [RepositoryOptions](/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider that can handle transactions (in this example we will be using the [in-memory database](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)).
+Create a [UnitOfWorkFactory](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Transactions/IUnitOfWorkFactory.cs) object with a registered ORM provider that can handle transactions (in this example we will be using the [in-memory database](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)).
 
 ```csharp
 using DotNetToolkit.Repository;
