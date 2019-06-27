@@ -18,7 +18,7 @@ Element | Description |
 parameters | Accepts a collection of parameter elements |
 parameter | A name value element |
 
-# Configuration File Template Example for NET451 & NETSTANDARD2
+# XML Configuration File Template Example
 
 **App.config**
 In order for the repositories to read data from the App.config the user will need to add a custom section handler and a configuration section:
@@ -66,7 +66,7 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-# Configuration File Template Example for NET451, NETSTANDARD1.3 & NETSTANDARD2
+# JSON Configuration File Template Example
 
 **appsettings.config**
 In order for the repositories to read data from the appsettings.json file the user will need to add a section to the file:
