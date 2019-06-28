@@ -1,8 +1,8 @@
-The DotNetToolkit.Repository also supports services and transactions. Services can be used by create an instance of the [Service](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Services/Service.cs) class which will use a [Unit of Work](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Transactions/IUnitOfWork.cs) for each transaction.
+The DotNetToolkit.Repository also supports services and transactions. Services can be used by creating an instance of the [Service](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Services/Service.cs) class which will use a [Unit of Work](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Transactions/IUnitOfWork.cs) for each transaction.
 
 # How to use
 
-First we need to define an entity type which will be managed by the servicesitory.
+First, we need to define an entity type which will be managed by the service.
 
 ```csharp
 namespace MyApplicationDemo
@@ -19,7 +19,6 @@ Create a [UnitOfWorkFactory](https://github.com/johelvisguzman/DotNetToolkit.Rep
 
 ```csharp
 using DotNetToolkit.Repository;
-using DotNetToolkit.Repository.Configuration.Options;
 using DotNetToolkit.Repository.InMemory;
 using DotNetToolkit.Repository.Services;
 using DotNetToolkit.Repository.Transactions;
