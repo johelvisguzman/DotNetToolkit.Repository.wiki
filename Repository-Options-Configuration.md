@@ -7,6 +7,8 @@ Currently the following are supported:
 * [DotNetToolkit.Repository.EntityFrameworkCore](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
 * [DotNetToolkit.Repository.AdoNet](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AdoNet)
 * [DotNetToolkit.Repository.NHibernate](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.NHibernate)
+* [DotNetToolkit.Repository.AzureStorageBlob](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AzureStorageBlob)
+* [DotNetToolkit.Repository.AzureStorageTable](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AzureStorageTable)
 * [DotNetToolkit.Repository.InMemory](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)
 * [DotNetToolkit.Repository.Json](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Json)
 * [DotNetToolkit.Repository.Xml](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.Xml)
