@@ -20,7 +20,6 @@ parameter | A name value element |
 
 # XML Configuration File Template Example
 
-**App.config**
 In order for the repositories to read data from the App.config the user will need to add a custom section handler and a configuration section:
 
 ```xml
@@ -68,7 +67,6 @@ var options = new RepositoryOptionsBuilder()
 
 # JSON Configuration File Template Example
 
-**appsettings.config**
 In order for the repositories to read data from the appsettings.json file the user will need to add a section to the file:
 
 ```json
