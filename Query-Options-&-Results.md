@@ -73,9 +73,6 @@ var queryOptions = new QueryOptions<Customer>()
 
 // **** Gets the query result ****
 
-// **** The total number is going to hold the actual number of rows before pagination is applied ****
-// **** This is being done in a single sql query statement ****
-
 var queryResult = repo.FindAll(queryOptions);
 ```
 
