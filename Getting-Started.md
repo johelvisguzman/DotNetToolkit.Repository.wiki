@@ -98,3 +98,4 @@ namespace MyApplicationDemo
     }
 }
 ```
+Please checkout the following guide on how to apply filtering, pagination, and even sorting using [query options](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Query-Options-&-Results).
