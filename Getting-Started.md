@@ -83,17 +83,17 @@ namespace MyApplicationDemo
 
             // **** Find Items **** 
             
-            customer = repo.Find(c=> c.Name.Equals("Random Name"));
+           var customerInDb = repo.Find(c=> c.Name.Equals("Random Name"));
 			
             // **** Update Items **** 
 
-            customer.Name = "New Random Name";
+            customerInDb.Name = "New Random Name";
 			
-            repo.Update(customer);
+            repo.Update(customerInDb);
 			
             // **** Delete Items **** 
             
-            repo.Delete(customer);
+            repo.Delete(customerInDb);
         }
     }
 }
