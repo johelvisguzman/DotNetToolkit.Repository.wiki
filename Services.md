@@ -78,17 +78,17 @@ namespace MyApplicationDemo
 
             // **** Find Items **** 
             
-            customer = service.Get(c=> c.Name.Equals("Random Name"));
+            var customerInDb = service.Get(c=> c.Name.Equals("Random Name"));
 			
             // **** Update Items **** 
 
-            customer.Name = "New Random Name";
+            customerInDb.Name = "New Random Name";
 			
-            service.Update(customer);
+            service.Update(customerInDb);
 			
             // **** Delete Items **** 
             
-            service.Delete(customer);
+            service.Delete(customerInDb);
         }
     }
 }
