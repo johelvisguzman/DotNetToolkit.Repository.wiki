@@ -79,14 +79,6 @@ var options = new RepositoryOptionsBuilder()
     .Options;
 ```
 
-We can register a mapping provider which takes in a data reader object that is returned by an executed SQL query, and maps it into a new entity form. For more, please check out the [Execute Raw Sql Queries](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Execute-Raw-Sql-Queries) guide.
-
-```csharp
-var options = new RepositoryOptionsBuilder()
-    .UseMapperProvider(new MapperProvider())
-    .Options;
-```
-
 We can also configure the repositories from a configuration file. For more configuration details, please check out the [Config File Setup](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Config-File-Setup) guide.
 
 ```csharp
