@@ -8,7 +8,6 @@ defaultContextFactory | A typed element that defines the default repository cont
 interceptors | Accepts a collection of typed interceptor elements |
 interceptor | A typed element that defines an interceptor which can intercept activity within the repository |
 loggingProvider | A typed element that defines a logging provider for logging activity within the repository |
-mappingProvider | A typed element that defines a mapping provider for mapping entities when a raw SQL query is executed |
 cachingProvider | A typed element that defines a caching provider for caching query results within the repository |
 
 Each element can accept a collection of parameters which can be used to construct the type.
@@ -41,7 +40,6 @@ In order for the repositories to read data from the App.config the user will nee
         <parameter name="minLogLevel" value="Debug" />
       </parameters>
     </loggingProvider>
-    <cachingProvider type="DotNetToolkit.Repository.Caching.InMemory.InMemoryCacheProvider, DotNetToolkit.Repository.Caching.InMemory">
       <parameters>
         <parameter name="expiry" value="00:00:30" />
       </parameters>
@@ -90,9 +88,6 @@ In order for the repositories to read data from the appsettings.json file the us
       "parameters": {
         "expiry": "00:00:30"
       }
-    },
-    "mappingProvider": {
-      "type": "DotNetToolkit.Repository.Configuration.Mapper.MapperProvider, DotNetToolkit.Repository"
     },
     "interceptors": [
       {
