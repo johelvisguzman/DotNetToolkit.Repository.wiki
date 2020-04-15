@@ -30,26 +30,19 @@ In order for the repositories to read data from the App.config the user will nee
   </configSections>
   <repository>
     <defaultContextFactory type="DotNetToolkit.Repository.InMemory.Internal.InMemoryRepositoryContextFactory, DotNetToolkit.Repository.InMemory">
-      <parameters>
-        <parameter name="ignoreTransactionWarning" value="True" />
-        <parameter name="databaseName" value="__InMemoryDatabaseName__" />
-      </parameters>
+      <param name="ignoreTransactionWarning" value="True" />
+      <param name="databaseName" value="__InMemoryDatabaseName__" />
     </defaultContextFactory>
     <loggingProvider type="DotNetToolkit.Repository.Configuration.Logging.ConsoleLoggerProvider, DotNetToolkit.Repository">
-      <parameters>
-        <parameter name="minLogLevel" value="Debug" />
-      </parameters>
+      <param name="minLogLevel" value="Debug" />
     </loggingProvider>
-      <parameters>
-        <parameter name="expiry" value="00:00:30" />
-      </parameters>
+    <cachingProvider type="DotNetToolkit.Repository.Test.Data.TestCacheProvider, DotNetToolkit.Repository.Test">
+      <expiry value="00:00:30" />
     </cachingProvider>
-    <mappingProvider type="DotNetToolkit.Repository.Configuration.Mapper.MapperProvider, DotNetToolkit.Repository" />
     <interceptors>
-      <interceptor type="ExampleApplication.TestRepositoryInterceptor, ExampleApplication">
-        <parameters>
-          <parameter name="randomParameter" value="random parameter value"/>
-        </parameters>
+      <interceptor type="DotNetToolkit.Repository.Test.Data.TestRepositoryInterceptor, DotNetToolkit.Repository.Test">
+        <param name="p1" value="random param" />
+        <param name="p2" value="True" />
       </interceptor>
     </interceptors>
   </repository>
