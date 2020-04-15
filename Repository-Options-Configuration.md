@@ -36,9 +36,9 @@ namespace ExampleApplicationDemo
             _user = loggedInUser;
         }
 
-        public override void AddExecuting<TEntity>(TEntity entity)
+        public override void AddExecuting<TEntity>(RepositoryInterceptionContext<TEntity> interceptionContext)
         {
-            if (entity is IHaveTimeStamp haveStamp)
+            if (interceptionContext.Entity is IHaveTimeStamp haveStamp)
             {
                 var currentTime = DateTime.UtcNow;
 
@@ -49,9 +49,9 @@ namespace ExampleApplicationDemo
             }
         }
 
-        public override void UpdateExecuting<TEntity>(TEntity entity)
+        public override void UpdateExecuting<TEntity>(RepositoryInterceptionContext<TEntity> interceptionContext)
         {
-            if (entity is IHaveTimeStamp haveStamp)
+            if (interceptionContext.Entity is IHaveTimeStamp haveStamp)
             {
                 var currentTime = DateTime.UtcNow;
 
