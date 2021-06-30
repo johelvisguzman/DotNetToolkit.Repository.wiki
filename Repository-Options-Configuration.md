@@ -7,7 +7,6 @@ Currently, the following are supported:
 * [DotNetToolkit.Repository.EntityFramework](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFramework)
 * [DotNetToolkit.Repository.EntityFrameworkCore](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.EntityFrameworkCore)
 * [DotNetToolkit.Repository.AzureStorageBlob](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AzureStorageBlob)
-* [DotNetToolkit.Repository.AzureStorageTable](/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.AzureStorageTable)
 
 Activity within a repository can be intercepted by registering an interceptor (This would be helpful if we need to update an object timestamp before adding it to the database or something)
 
