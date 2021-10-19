@@ -6,16 +6,16 @@ Element | Description |
 --------- | ------------ |
 defaultContextFactory | A typed element that defines the default repository context factory to use |
 interceptors | Accepts a collection of typed interceptor elements |
-interceptor | A typed element that defines an interceptor which can intercept activity within the repository |
+interceptor | A typed element that defines an interceptor that can intercept activity within the repository |
 loggingProvider | A typed element that defines a logging provider for logging activity within the repository |
 cachingProvider | A typed element that defines a caching provider for caching query results within the repository |
 
-Each element can accept a collection of parameters which can be used to construct the type.
+Each element can accept a collection of parameters that can be used to construct the type.
 
 Element | Description |
 --------- | ------------ |
 parameters | Accepts a collection of parameter elements |
-parameter | A name value element |
+parameter | A name-value element |
 
 # XML Configuration File Template Example
 
@@ -37,7 +37,7 @@ In order for the repositories to read data from the App.config the user will nee
       <param name="minLogLevel" value="Debug" />
     </loggingProvider>
     <cachingProvider type="DotNetToolkit.Repository.Test.Data.TestCacheProvider, DotNetToolkit.Repository.Test">
-      <expiry value="00:00:30" />
+      <param name="expiry" value="00:00:30" />
     </cachingProvider>
     <interceptors>
       <interceptor type="DotNetToolkit.Repository.Test.Data.TestRepositoryInterceptor, DotNetToolkit.Repository.Test">
