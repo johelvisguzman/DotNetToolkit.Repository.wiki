@@ -23,7 +23,7 @@ namespace MyApplicationDemo
 }
 ```
 
-Create a [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object with a registered ORM provider to be used (in this example we will be using the [in-memory database](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)). The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). For more configuration details, please check out the [Configuration](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
+Create a [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/IRepositoryOptions.cs) object with a registered ORM provider to be used (in this example we will be using the [in-memory database](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository.InMemory)). The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/RepositoryOptionsBuilder.cs). For more configuration details, please check out the [Configuration](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Repository-Options-Configuration) guide.
 
 Additionally, the repositories can also be configured using the [RepositoryDependencyResolver](https://github.com/johelvisguzman/DotNetToolkit.Repository/tree/master/src/DotNetToolkit.Repository/RepositoryDependencyResolver.cs) to use an IOC container.
 
@@ -98,4 +98,4 @@ namespace MyApplicationDemo
     }
 }
 ```
-Please checkout the following guide on how to apply filtering, pagination, and even sorting using [query options](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Query-Options-&-Results).
+Please check out the following guide on how to apply filtering, pagination, and even sorting using [query options](https://github.com/johelvisguzman/DotNetToolkit.Repository/wiki/Query-Options-&-Results).
