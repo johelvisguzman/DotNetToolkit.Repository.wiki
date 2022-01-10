@@ -1,5 +1,5 @@
-The repositories can be configured using the [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object, which can use ORM frameworks like Entity Framework.
-The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/Configuration/Options/RepositoryOptionsBuilder.cs). 
+The repositories can be configured using the [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/IRepositoryOptions.cs) object, which can use ORM frameworks like Entity Framework.
+The [RepositoryOptions](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/IRepositoryOptions.cs) object is built using the [RepositoryOptionsBuilder](https://github.com/johelvisguzman/DotNetToolkit.Repository/blob/master/src/DotNetToolkit.Repository/RepositoryOptionsBuilder.cs). 
 
 Currently, the following are supported:
 
